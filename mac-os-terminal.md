@@ -1,5 +1,3 @@
-mac os terminal
-
 **建立新目录**
 mkdir 目录名 
 例：在驱动目录下建一个备份目录 backup 
